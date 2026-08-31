@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT
+==================================================
+NFLX | Quantity: 900 | Price: ₹180 | Investment: ₹162000
+META | Quantity: 678 | Price: ₹320 | Investment: ₹216960
+
+Total Investment: ₹378960
